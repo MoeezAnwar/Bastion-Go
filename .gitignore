@@ -1,0 +1,34 @@
+# Build artifacts
+firmware/build/
+firmware/bin/
+firmware/staging_dir/
+firmware/tmp/
+
+# Dashboard
+dashboard/node_modules/
+dashboard/dist/
+dashboard/.next/
+dashboard/.env
+dashboard/.env.local
+
+# KiCad
+hardware/*.kicad_pcb-bak
+hardware/*-backups/
+hardware/*.000
+hardware/*.lck
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Secrets — never commit
+*.pem
+*.key
+wg-private.conf
+secrets/
